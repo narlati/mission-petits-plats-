@@ -2,32 +2,9 @@
 
 import { useState } from 'react';
 
-export default function TagSelector({ label, options = [], selectedTags = [], onTagSelect, color = "emerald" }) {
+export default function TagSelector({ label, options = [], selectedTags = [], onTagSelect}) {
   const [isOpen, setIsOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
-
-  const colorClasses = {
-    emerald: {
-      bg: 'bg-emerald-500',
-      hover: 'hover:bg-emerald-600',
-      ring: 'focus:ring-emerald-300',
-      tag: 'bg-emerald-100 text-emerald-800',
-    },
-    blue: {
-      bg: 'bg-blue-500',
-      hover: 'hover:bg-blue-600',
-      ring: 'focus:ring-blue-300',
-      tag: 'bg-blue-100 text-blue-800',
-    },
-    rose: {
-      bg: 'bg-rose-500',
-      hover: 'hover:bg-rose-600',
-      ring: 'focus:ring-rose-300',
-      tag: 'bg-rose-100 text-rose-800',
-    },
-  };
-
-  const colors = colorClasses[color] || colorClasses.emerald;
 
   const filteredOptions = options.filter(option =>
     option.toLowerCase().includes(searchTerm.toLowerCase()) &&
@@ -44,7 +21,7 @@ export default function TagSelector({ label, options = [], selectedTags = [], on
     <div className="relative">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className={`${colors.bg} ${colors.hover} text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 transition-all shadow-md ${colors.ring} focus:ring-2 focus:outline-none min-w-[180px] justify-between`}
+        className="w-[195px] h-[56px] bg-white text-gray-900 font-manrope text-[16px] tracking-normal pt-[17px] pr-[16px] pb-[17px] pl-[16px] rounded-[11px] font-semibold flex items-center gap-[63px] transition-all focus:ring-2 focus:outline-none justify-between"
       >
         <span>{label}</span>
         <svg

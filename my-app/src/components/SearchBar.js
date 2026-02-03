@@ -17,7 +17,7 @@ export default function SearchBar({ placeholder = "Rechercher une recette, un in
           value={searchQuery}
           onChange={handleChange}
           placeholder={placeholder}
-          className="w-full min-h-[72px] h-full py-4 px-6 pr-14 rounded-xl text-lg bg-white text-gray-800 placeholder-gray-400 shadow-xl focus:outline-none focus:ring-4 focus:ring-white/30 transition-all"
+          className="font-manrope w-full min-h-[72px] h-full py-4 px-6 pr-14 rounded-xl text-lg bg-white text-gray-800 placeholder-gray-400 shadow-xl focus:outline-none focus:ring-4 focus:ring-white/30 transition-all"
         />
         <button
           type="submit"

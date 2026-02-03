@@ -2,15 +2,6 @@
 
 import SearchBar from './SearchBar';
 
-
-//font-family: 'Anton', sans-serif;
-// font-weight: 400;
-// font-style: normal;
-// font-size: 44px;
-// line-height: 1;
-// letter-spacing: normal;
-// text-align: center;
-
 export default function Banner() {
   return (
     <header 
@@ -21,11 +12,11 @@ export default function Banner() {
       <div className="absolute inset-0 bg-black/40" />
 
       {/* Logo en haut à gauche */}
-      <div className="absolute w-[207px] h-[25px] top-[51px] left-[69px] z-20">
-        <span className="absolute w-[180px] h-[25px] text-white font-bold text-xl tracking-wide">LES PETITS PLATS</span>
+      <div className="absolute w-[207px] h-[25px] top-[51px] left-[69px] z-20 flex items-center">
+        <span className="w-[180px] h-[25px] text-white font-bold text-[28px] tracking-normal flex items-center">LES PETITS PLATS</span>
         <svg 
           xmlns="http://www.w3.org/2000/svg" 
-          className="absolute w-[22px] h-[21px] top-[4px] left-[185px] text-white" 
+          className="w-[22px] h-[21px] ml-[5px] text-white flex-shrink-0" 
           fill="none" 
           viewBox="0 0 24 24" 
           stroke="currentColor" 
@@ -38,10 +29,10 @@ export default function Banner() {
       
       {/* Contenu centré */}
       <div className="absolute z-10 flex flex-col items-center justify-center w-[890px] h-[132px] top-[245px] left-1/2 -translate-x-1/2">
-        <h1 className="text-[44px] leading-[100%] tracking-normal text-yellow-400 text-center">
+        <h1 className="text-[44px] tracking-normal text-(--color-primary) text-center">
           DÉCOUVREZ NOS RECETTES
           <br />
-          DU QUOTIDIEN, SIMPLES ET DÉLICIEUSES
+          DU QUOTIDIEN,SIMPLES ET DÉLICIEUSES
         </h1>
       </div>
       
