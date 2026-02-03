@@ -107,39 +107,42 @@ const filteredRecipes = (allRecipes || []).filter(recipe => {
   const totalRecipes = filteredRecipes.length;
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen">
       {/* Banner with search */}
       <Banner />
 
       {/* Main content */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-[30px]">
         {/* Filters section */}
-        <section className="mb-8">
-          <div className="flex flex-wrap gap-4">
-            <TagSelector
-              label="Ingrédients"
-              options={availableIngredients}
-              selectedTags={selectedIngredients}
-              onTagSelect={toggleIngredient}
-              color="emerald"
-            />
-            <TagSelector
-              label="Appareils"
-              options={availableAppareils}
-              selectedTags={selectedAppareils}
-              onTagSelect={toggleAppareil}
-              color="blue"
-            />
-            <TagSelector
-              label="Ustensiles"
-              options={availableUstensiles}
-              selectedTags={selectedUstensiles}
-              onTagSelect={toggleUstensile}
-              color="rose"
-            />
+        <section className="mb-[60px]">
+          <div className="flex items-center">
+            {/* Conteneur des 3 boutons - 715px x 56px */}
+            <div className="w-[715px] h-[56px] flex items-center gap-[65px]">
+              <TagSelector
+                label="Ingrédients"
+                options={availableIngredients}
+                selectedTags={selectedIngredients}
+                onTagSelect={toggleIngredient}
+                color="emerald"
+              />
+              <TagSelector
+                label="Appareils"
+                options={availableAppareils}
+                selectedTags={selectedAppareils}
+                onTagSelect={toggleAppareil}
+                color="blue"
+              />
+              <TagSelector
+                label="Ustensiles"
+                options={availableUstensiles}
+                selectedTags={selectedUstensiles}
+                onTagSelect={toggleUstensile}
+                color="rose"
+              />
+            </div>
 
             {/* Recipe count */}
-            <div className="ml-auto flex items-center">
+            <div className="ml-auto">
               <span className="text-xl font-bold text-gray-700">
                 {totalRecipes} recette{totalRecipes > 1 ? 's' : ''}
               </span>
@@ -148,9 +151,9 @@ const filteredRecipes = (allRecipes || []).filter(recipe => {
         </section>
 
         {/* Recipes grid */}
-        <section>
+        <section className="w-[1236px] min-h-[3122px] rounded-[21px]">
           {filteredRecipes.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-3 gap-[48px]">
               {filteredRecipes.map((recipe) => (
                 <RecipeCard
                   key={recipe.id}
